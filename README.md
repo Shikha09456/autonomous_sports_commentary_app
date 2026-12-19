@@ -234,12 +234,6 @@ The project follows a modular, multi-agent architecture.
 - Docker Compose
 - Dockerfile
 
-### Monitoring and MLOps
-- Prometheus (monitoring integration under development)
-- MLflow (planned experiment tracking)
-- Prompt versioning (planned)
-- Model evaluation and logging (future enhancement)
-
 ---
 
 ## 📊 5. Dataset and Data Engineering
@@ -300,32 +294,12 @@ Cricsheet JSON Files
 
 ---
 
-## 🔍 6. RAG and Semantic Retrieval
 
-The project explores Retrieval-Augmented Generation (RAG) to provide contextual cricket information to AI agents.
-
-### Technologies
-
-- Sentence Transformers
-- FAISS
-- Hugging Face
-- Vector embeddings
-- Semantic search
 
 ### Workflow
 
-1. Process historical cricket information.
-2. Convert relevant information into vector embeddings.
-3. Store embeddings in a FAISS index.
-4. Retrieve relevant cricket information.
-5. Provide retrieved context to the LLM.
-6. Generate context-aware responses.
 
-This architecture can support historical match queries, player-related information, and contextual cricket analysis.
-
----
-
-## 🔊 7. Text-to-Speech Pipeline
+## 🔊 6. Text-to-Speech Pipeline
 
 The project uses Kokoro TTS for speech generation.
 
@@ -359,7 +333,7 @@ AI Generated Commentary
 
 ---
 
-## 💻 8. Application Interface
+## 💻 7. Application Interface
 
 The application is developed using Streamlit.
 
@@ -374,7 +348,7 @@ The application is developed using Streamlit.
 
 ---
 
-## 📁 9. Project Structure
+## 📁 8. Project Structure
 
 The following is a representative structure; adapt folder names to match the actual repository.
 
@@ -412,7 +386,7 @@ autonomous_sports_commentary_app/
 
 ---
 
-## ⚙️ 10. Installation and Setup
+## ⚙️ 9. Installation and Setup
 
 ### Prerequisites
 
@@ -476,7 +450,7 @@ Open the local URL displayed in your terminal.
 
 ---
 
-## 🐳 11. Docker Deployment
+## 🐳 10. Docker Deployment
 
 The application supports containerization using Docker.
 
@@ -514,7 +488,7 @@ docker compose down
 
 ---
 
-## ☁️ 12. AWS Deployment Architecture
+## ☁️ 11. AWS Deployment Architecture
 
 The intended cloud deployment architecture uses Amazon EC2 to host the containerized application.
 
@@ -556,34 +530,7 @@ AWS deployment requires the appropriate IAM permissions, security-group configur
 
 ---
 
-## 📈 13. MLOps and Monitoring Roadmap
-
-The project is designed to evolve into a production-oriented AI system.
-
-### Planned MLOps Capabilities
-
-**MLflow**
-- Experiment tracking.
-- Model performance tracking.
-- Prompt experiment comparison.
-- Evaluation history.
-
-**Prompt Management**
-- Prompt versioning.
-- Prompt comparison.
-- Commentary quality evaluation.
-
-**Prometheus**
-- Application metrics collection.
-- Performance monitoring.
-- Resource monitoring.
-- Monitoring of application health.
-
-These capabilities are under development and should not be considered fully operational until configured and tested.
-
----
-
-## 🧪 14. Testing and Current Development Status
+## 🧪 12. Testing and Current Development Status
 
 The project has undergone component-level testing and simulation runs.
 
@@ -606,7 +553,7 @@ The project has undergone component-level testing and simulation runs.
 
 ---
 
-## 🔮 15. Future Enhancements
+## 🔮 13. Future Enhancements
 
 - Fully autonomous multi-agent commentary.
 - Improved real-time match simulation.
@@ -625,7 +572,7 @@ The project has undergone component-level testing and simulation runs.
 
 ---
 
-## 🎓 16. Learning Outcomes
+## 🎓 14. Learning Outcomes
 
 This project provides practical experience in:
 
@@ -645,7 +592,7 @@ This project provides practical experience in:
 
 ---
 
-## 👩‍💻 17. Author
+## 👩‍💻 15. Author
 
 **Shikha Kumari**
 
