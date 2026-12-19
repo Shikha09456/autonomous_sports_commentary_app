@@ -1,0 +1,15 @@
+requests
+boto3
+python-dotenv
+tqdm
+langchain
+langgraph
+langchain-core
+langchain-groq
+python-dotenv
+faster-whisper
+psycopg2-binary
+numpy
+soundfile
+kokoro
+prometheus-client

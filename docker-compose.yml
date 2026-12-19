@@ -1,0 +1,8 @@
+services:
+  sports-commentary:
+    build: .
+    image: sports-commentary:latest
+    container_name: sports-container
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
