@@ -6,10 +6,10 @@ langchain
 langgraph
 langchain-core
 langchain-groq
+python-dotenv
 faster-whisper
 psycopg2-binary
 numpy
 soundfile
 kokoro
-streamlit
-mlflow
+prometheus-client
